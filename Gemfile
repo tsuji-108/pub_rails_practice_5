@@ -40,7 +40,7 @@ group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
 
   # Rails 8.0.x is not compatible with Minitest 6.x
-  gem "minitest", "~> 5.25"
+  gem "minitest", "~> 6.0"
 
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
   gem "brakeman", require: false
