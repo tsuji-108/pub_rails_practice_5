@@ -1,0 +1,6 @@
+runtime: custom
+entrypoint: bundle exec rails server -p $PORT
+env: flex
+service: rails-test
+includes:
+- secret.yaml
